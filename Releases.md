@@ -1,0 +1,87 @@
+# Iridium Browser releases
+
+This is a list of all our public releases. Newest release is found at the top.
+
+## next
+
+The following changes are planned to land with next Iridium release.
+
+- User agent synchronized with upstream [#12](https://github.com/iridium-browser/iridium-browser/issues/12)
+- Download safe browsing data from iridiumbrowser.de host [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
+- Disable update check [#9](https://github.com/iridium-browser/iridium-browser/issues/9)
+- Disable experiment status check [#8](https://github.com/iridium-browser/iridium-browser/issues/8)
+- Use Iridium wording in "Add people" strings [#6](https://github.com/iridium-browser/iridium-browser/issues/6)
+- Open about:blank in new tabs [#4](https://github.com/iridium-browser/iridium-browser/issues/4)
+- Dictionary download from iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
+- Omni bar function when set to Google search [#1](https://github.com/iridium-browser/iridium-browser/issues/1)
+
+## 43.1 (current release)
+
+- Based on Chromium 43.0.2357.85
+- Mouse events in Virtualbox work again [#5](https://github.com/iridium-browser/iridium-browser/issues/5)
+- URLs to be retrieved are now printed to stderr
+- Installation of extensions (broken in 43.0) works again
+
+## 43.0
+
+- Based on Chromium 43.0.2357.83
+- Accessing trk URLs will now show a Javascript alert box
+
+## 42.0
+
+- Based on Chromium 42.0.2311.138
+- [Qwant](https://www.qwant.com) is now the default search engine
+- IPv6 is now probed with a DNS root server address
+
+## 41.2
+
+- IDS_SSL_* compile warnings resolved
+- Mismatch of printf arguments with format specifier string resolved
+- User-Agent updated to match Chromium base version
+
+## 41.1
+
+- Replace gstatic.com/.../plugins_2 by copy cached on safebrowsing.iridiumbrowser.de
+- __FUNCSIG__ replacement for Windows
+- MacOS branding and appstore sandboxing patches included
+
+## 41.0
+
+- Based on Chromium 41.0.2272.118
+
+## 40.2
+
+## 40.1
+
+- Based on Chromium 40.0.2214.111
+
+## 40.0
+
+- Based on Chromium 40.0.2214.93
+
+## 39.2
+
+## 39.1
+
+- Based on Chromium 39.0.2171.95
+
+## 39.0
+
+- Based on Chromium 39.0.2171.65
+
+## 38.0
+
+## 37.3
+
+## 37.2
+
+## 37.1
+
+## 37.0
+
+- Based on Chromium 37.0.2062.94
+
+## 36.0
+
+- Based on Chromium 36.0.1985.125
+- Initial public release on 2014-09-22
