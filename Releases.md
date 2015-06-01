@@ -2,30 +2,35 @@
 
 This is a list of all our public releases. Newest release is found at the top.
 
-## next
+## future release
 
 The following changes are planned to land with next Iridium release.
 
 - User agent synchronized with upstream [#12](https://github.com/iridium-browser/iridium-browser/issues/12)
 - Download safe browsing data from iridiumbrowser.de host [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
+- Use Iridium wording in "Add people" strings [#6](https://github.com/iridium-browser/iridium-browser/issues/6)
+- Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Disable update check [#9](https://github.com/iridium-browser/iridium-browser/issues/9)
 - Disable experiment status check [#8](https://github.com/iridium-browser/iridium-browser/issues/8)
-- Use Iridium wording in "Add people" strings [#6](https://github.com/iridium-browser/iridium-browser/issues/6)
+
+## planned release (43.2)
+
+- Do not nag when Omnibar is set to use Google Search [#1](https://github.com/iridium-browser/iridium-browser/issues/1)
+- When downloading dictionaries, replace trk:173 alert by confirm dialog [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Open about:blank in new tabs [#4](https://github.com/iridium-browser/iridium-browser/issues/4)
-- Dictionary download from iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
-- Omni bar function when set to Google search [#1](https://github.com/iridium-browser/iridium-browser/issues/1)
 
 ## 43.1 (current release)
 
 - Based on Chromium 43.0.2357.85
-- Mouse events in Virtualbox work again [#5](https://github.com/iridium-browser/iridium-browser/issues/5)
-- URLs to be retrieved are now printed to stderr
 - Installation of extensions (broken in 43.0) works again
 
 ## 43.0
 
+- Not announced; except for source, not released
 - Based on Chromium 43.0.2357.83
+- Mouse events in Virtualbox work again [#5](https://github.com/iridium-browser/iridium-browser/issues/5)
 - Accessing trk URLs will now show a Javascript alert box
+- URLs to be retrieved are now printed to stderr
 
 ## 42.0
 
