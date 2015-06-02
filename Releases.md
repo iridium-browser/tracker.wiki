@@ -8,16 +8,16 @@ The following changes are planned to land with next Iridium release.
 
 - User agent synchronized with upstream [#12](https://github.com/iridium-browser/iridium-browser/issues/12)
 - Download safe browsing data from iridiumbrowser.de host [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
-- Use Iridium wording in "Add people" strings [#6](https://github.com/iridium-browser/iridium-browser/issues/6)
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
-- Disable update check [#9](https://github.com/iridium-browser/iridium-browser/issues/9)
-- Disable experiment status check [#8](https://github.com/iridium-browser/iridium-browser/issues/8)
 
 ## planned release (43.2)
 
 - Do not nag when Omnibar is set to use Google Search [#1](https://github.com/iridium-browser/iridium-browser/issues/1)
 - When downloading dictionaries, replace trk:173 alert by confirm dialog [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Open about:blank in new tabs [#4](https://github.com/iridium-browser/iridium-browser/issues/4)
+- Use Iridium wording in "Add people" strings [#6](https://github.com/iridium-browser/iridium-browser/issues/6)
+- Disable experiment status check [#8](https://github.com/iridium-browser/iridium-browser/issues/8)
+- Disable update check [#9](https://github.com/iridium-browser/iridium-browser/issues/9)
 
 ## 43.1 (current release)
 
