@@ -10,8 +10,9 @@ The following changes are planned to land with next Iridium release.
 - Download safe browsing data from iridiumbrowser.de host [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 
-## planned release (43.2)
+## 43.2
 
+- Based on Chromium 43.0.2357.83
 - Do not nag when Omnibar is set to use Google Search [#1](https://github.com/iridium-browser/iridium-browser/issues/1)
 - When downloading dictionaries, replace trk:173 alert by confirm dialog [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Open about:blank in new tabs [#4](https://github.com/iridium-browser/iridium-browser/issues/4)
@@ -21,7 +22,7 @@ The following changes are planned to land with next Iridium release.
 
 ## 43.1 (current release)
 
-- Based on Chromium 43.0.2357.85
+- Based on Chromium 43.0.2357.83
 - Installation of extensions (broken in 43.0) works again
 
 ## 43.0
