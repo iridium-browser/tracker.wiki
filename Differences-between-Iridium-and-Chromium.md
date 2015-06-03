@@ -9,20 +9,26 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Disable using system-provided plugins (i.e. Java, Flash, etc.).
 
 ## Privacy enhancements
-* Use RIPE NCC root server instead of Google for IPv6 probe.
 * Disable "Use a web service to help resolve navigation errors".
 * Disable autocomplete through prediction service when typing in Omnibox.
 * Always send "Do-Not-Track" header.
-* Disable network / DNS prediction.
+* Network/DNS prediction is disabled by default
 * Block third-party cookies by default.
-* Disable link auditing (`<a ping="...">`).
+* Autoupdate is disabled
+* Link auditing (`<a ping="...">`) is disabled by default.
 * Disable translation service.
-* Disable autoupdate globally.
 * Disable Google promotion fetching.
 * Fetch safebrowsing list from `iridiumbrowser.de` where it will be updated regularly.
 * Fetch plugins list from `iridiumbrowser.de` where it will be updated regularly.
-* Disable GCM status check.
-* Only store site data (cookies, local storage, etc.) until exit by default.
+* GCM status check is hard-disabled
+* Site data (cookies, local storage, etc.) is only kept until exit, by default.
+* Passwords are not stored by default
+* Input form autofill is disabled by default
+* For IPv6 probes, use a DNS root server instead of Google
+
+## Networking changes
+* Network/DNS prediction is disabled by default to save on network traffic
+* Link auditing (`<a ping="...">`) is disabled by default to save on network traffic.
 
 ## Disabled features
 * Disable automatic fillout of forms.
