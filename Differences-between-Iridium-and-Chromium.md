@@ -6,6 +6,7 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Increase RSA keysize to 2048 bits for self-signed certificates (used by WebRTC).
 * Generate a new WebRTC identity for each connection instead of reusing identities for 30 days.
 * Generate a new ECDHE keypair for each WebRTC connection instead of reusing them for multiple connections.
+* Disable using system-provided plugins (i.e. Java, Flash, etc.).
 
 ## Privacy enhancements
 * Use RIPE NCC root server instead of Google for IPv6 probe.
@@ -27,7 +28,6 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Disable cloud printing.
 * Disable background mode.
 * Disable EV certificates, so they are shown just like "normal" certificates.
-* Disable using system-provided plugins.
 
 ## Other changes
 * Change default search engine to Qwant and add DuckDuckGo as selection.
