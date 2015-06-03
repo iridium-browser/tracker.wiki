@@ -22,7 +22,7 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Fetch safebrowsing list from `iridiumbrowser.de` where it will be updated regularly.
 * Fetch plugins list from `iridiumbrowser.de` where it will be updated regularly.
 * Disable GCM status check.
-* Only store cookies until exit.
+* Only store cookies until exit by default.
 
 ## Disabled features
 * Disable automatic fillout of forms.
