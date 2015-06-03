@@ -9,6 +9,7 @@ The following changes are planned to land with next Iridium release.
 - User agent synchronized with upstream [#12](https://github.com/iridium-browser/iridium-browser/issues/12)
 - Download safe browsing data from iridiumbrowser.de host [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
+- Get rid of Javascript alert box on trk URL access (find a non blocking solution) [#11](https://github.com/iridium-browser/iridium-browser/issues/11)
 
 ## 43.2
 
