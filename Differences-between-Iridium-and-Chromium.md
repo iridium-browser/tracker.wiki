@@ -22,9 +22,11 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Fetch safebrowsing list from `iridiumbrowser.de` where it will be updated regularly.
 * Fetch plugins list from `iridiumbrowser.de` where it will be updated regularly.
 * Disable GCM status check.
+* Only store cookies until exit.
 
 ## Disabled features
 * Disable automatic fillout of forms.
+* Don't store passwords by default.
 * Disable cloud printing.
 * Disable background mode.
 * Disable EV certificates, so they are shown just like "normal" certificates.
@@ -33,3 +35,6 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Change default search engine to Qwant and add DuckDuckGo as selection.
 * Add certificate pinning for `iridiumbrowser.de`.
 * Let user confirm downloading translation dictionaries from Google.
+* Always prompt for download directory.
+* Don't ask to send settings to Google by default on profile reset.
+* Don't warn about missing API keys (services are not used anyway).
