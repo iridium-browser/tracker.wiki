@@ -1,0 +1,35 @@
+# Differences between Iridium and Chromium
+
+This page describes the changes we did in Iridium compared to the Chromium base version. Please note that this list might not be exhaustive, so always check the Git repository at https://git.iridiumbrowser.de/cgit.cgi/iridium-browser/ for the latest changes.
+
+## Security improvements
+* Increase RSA keysize to 2048 bits for self-signed certificates (used by WebRTC).
+* Generate a new WebRTC identity for each connection instead of reusing identities for 30 days.
+* Generate a new ECDHE keypair for each WebRTC connection instead of reusing them for multiple connections.
+
+## Privacy enhancements
+* Use RIPE NCC root server instead of Google for IPv6 probe.
+* Disable "Use a web service to help resolve navigation errors".
+* Disable autocomplete through prediction service when typing in Omnibox.
+* Always send "Do-Not-Track" header.
+* Disable network / DNS prediction.
+* Block third-party cookies by default.
+* Disable link auditing (`<a ping="...">`).
+* Disable translation service.
+* Disable autoupdate globally.
+* Disable Google promotion fetching.
+* Fetch safebrowsing list from `iridiumbrowser.de` where it will be updated regularly.
+* Fetch plugins list from `iridiumbrowser.de` where it will be updated regularly.
+* Disable GCM status check.
+
+## Disabled features
+* Disable automatic fillout of forms.
+* Disable cloud printing.
+* Disable background mode.
+* Disable EV certificates, so they are shown just like "normal" certificates.
+* Disable using system-provided plugins.
+
+## Other changes
+* Change default search engine to Qwant and add DuckDuckGo as selection.
+* Add certificate pinning for `iridiumbrowser.de`.
+* Let user confirm downloading translation dictionaries from Google.
