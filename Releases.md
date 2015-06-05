@@ -12,7 +12,7 @@ The following changes are planned to land with next Iridium release.
 - Get rid of Javascript alert box on trk URL access (find a non blocking solution) [#11](https://github.com/iridium-browser/iridium-browser/issues/11)
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 
-## 43.3
+## 43.3 (current release)
 
 - Resolve crash in UpdateCheckerImpl::OnRequestSenderComplete (was introduced in 43.2)
 
@@ -26,7 +26,7 @@ The following changes are planned to land with next Iridium release.
 - Disable experiment status check [#8](https://github.com/iridium-browser/iridium-browser/issues/8)
 - Disable update check [#9](https://github.com/iridium-browser/iridium-browser/issues/9)
 
-## 43.1 (current release)
+## 43.1
 
 - Based on Chromium 43.0.2357.83
 - Installation of extensions (broken in 43.0) works again
