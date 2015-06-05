@@ -13,7 +13,7 @@ The following changes are planned to land with next Iridium release.
 
 ## 43.3
 
-- Resolve crash in UpdateCheckerImpl::OnRequestSenderComplete (was introduced in 42.2)
+- Resolve crash in UpdateCheckerImpl::OnRequestSenderComplete (was introduced in 43.2)
 
 ## 43.2
 
