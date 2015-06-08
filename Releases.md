@@ -11,7 +11,7 @@ The following changes are planned to land with next Iridium release.
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Get rid of Javascript alert box on trk URL access (find a non blocking solution) [#11](https://github.com/iridium-browser/iridium-browser/issues/11)
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
-- Qwant omni search should use type web ([#15](https://github.com/iridium-browser/iridium-browser/issues/15)
+- Qwant omni search should use type web [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
 
 ## 43.3 (current release)
 
