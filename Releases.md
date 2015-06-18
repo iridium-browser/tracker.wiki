@@ -12,7 +12,11 @@ The following changes are planned to land with next Iridium release.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Qwant omni search should use type web [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
 
-## 43.4 (current release)
+## 43.5 (current release)
+
+- Avoid even building the HotWording C code and browser extension
+
+## 43.4
 
 - Based on Chromium 43.0.2357.125
 - Replace Javascript alert box on trk: URL access by a yellow notification bar [#11](https://github.com/iridium-browser/iridium-browser/issues/11)
