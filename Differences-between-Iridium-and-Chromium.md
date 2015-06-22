@@ -39,15 +39,14 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 
 ## Networking changes
 
-* Network/DNS prediction is disabled by default to save on network traffic
-* Link auditing (`<a ping="...">`) is disabled by default to save on network traffic
-
-
+* Network/DNS prediction is disabled by default
+* Link auditing (`<a ping="...">`) is disabled by default
 
 
 ## Other changes
 
-* Change default search engine to Qwant and add DuckDuckGo as selection
+* Add DuckDuckGo search provider 
+* Add Qwant search provider
 * Add certificate pinning for `iridiumbrowser.de`
 * Let user confirm downloading translation dictionaries from Google
 * Always prompt for download directory
