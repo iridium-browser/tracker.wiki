@@ -52,4 +52,4 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Always prompt for download directory
 * Don't ask to send settings to Google by default on profile reset
 * Don't warn about missing API keys (services are not used anyway)
-* Iridium will show a warning bar when running possibly unwanted requests (trk prefix).
+* Iridium will show a warning bar when running possibly unwanted requests (trk prefix)
