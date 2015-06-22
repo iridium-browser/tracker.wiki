@@ -1,13 +1,13 @@
 # Differences between Iridium and Chromium
 
-This page describes the changes we did in Iridium compared to the Chromium base version. Please note that this list might not be exhaustive, so always check the Git repository at https://git.iridiumbrowser.de/cgit.cgi/iridium-browser/ for the latest changes.
+This page describes the changes we did in Iridium compared to the Chromium base version. Please note that this list might not be exhaustive, so always check the Git repository at https://git.iridiumbrowser.de/cgit.cgi/iridium-browser/ for the latest changes
 
 ## Security improvements
 
-* Increase RSA keysize to 2048 bits for self-signed certificates (used by WebRTC).
-* Generate a new WebRTC identity for each connection instead of reusing identities for 30 days.
-* Generate a new ECDHE keypair for each WebRTC connection instead of reusing them for multiple connections.
-* Disable using system-provided plugins (i.e. Java, Flash, etc.).
+* Increase RSA keysize to 2048 bits for self-signed certificates (used by WebRTC)
+* Generate a new WebRTC identity for each connection instead of reusing identities for 30 days
+* Generate a new ECDHE keypair for each WebRTC connection instead of reusing them for multiple connections
+* Disable using system-provided plugins (i.e. Java, Flash, etc.)
 
 ## Privacy enhancements
 
