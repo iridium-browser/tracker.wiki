@@ -13,8 +13,9 @@ The following changes are planned to land with next Iridium release.
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
 
-## next release (WIP)
+## next release (43.6)
 
+- Based on Chromium 43.0.2357.130
 - Omnibar with Qwant backend will only search the "Web" space (rather than "Web, Images and News") [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
 - Disable Google Now extension
 - Additional code paths of Hotword, New Tab Page Promo, and Network Prediction have been disabled
