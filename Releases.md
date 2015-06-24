@@ -17,7 +17,7 @@ The following changes are planned to land with next Iridium release.
 
 - Omnibar with Qwant backend will only search the "Web" space (rather than "Web, Images and News") [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
 - Disable Google Now extension
-- More code parts of Hotword and New Tab Page Promo have been disabled
+- Additional code paths of Hotword, New Tab Page Promo, and Network Prediction have been disabled
 
 ## 43.5 (current release)
 
