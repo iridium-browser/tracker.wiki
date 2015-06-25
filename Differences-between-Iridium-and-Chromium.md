@@ -35,6 +35,7 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 * Disable Google translation service
 * Disable Google promotion fetching
 * Disable Google Clould Messagin (GCM) status check
+* Disable Google Now
 * Disable automatic update check
 
 ## Networking changes
