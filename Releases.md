@@ -13,6 +13,7 @@ The following changes are planned to land with next Iridium release.
 - Always show component extensions in `chrome://extensions` [#28](https://github.com/iridium-browser/iridium-browser/issues/28)
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
 - Change setting for notifications about new network printers to be off by default [#31](https://github.com/iridium-browser/iridium-browser/issues/31)
+- Do not load search page in new tab [#32](https://github.com/iridium-browser/iridium-browser/issues/32)
 
 
 ## next release (43.6)
