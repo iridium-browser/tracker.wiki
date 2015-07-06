@@ -14,6 +14,7 @@ The following changes are planned to land with next Iridium release.
 
 ## next release (43.7)
 
+- Show truly blank pages when opening new tab [#33](https://github.com/iridium-browser/iridium-browser/issues/33) instead of search page
 - Do not load search page in new tab [#32](https://github.com/iridium-browser/iridium-browser/issues/32)
 - Change setting for notifications about new network printers to be off by default [#31](https://github.com/iridium-browser/iridium-browser/issues/31)
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
