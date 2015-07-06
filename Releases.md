@@ -11,12 +11,14 @@ The following changes are planned to land with next Iridium release.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 - Always show component extensions in `chrome://extensions` [#28](https://github.com/iridium-browser/iridium-browser/issues/28)
-- Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
-- Change setting for notifications about new network printers to be off by default [#31](https://github.com/iridium-browser/iridium-browser/issues/31)
+
+## next release (43.7)
+
 - Do not load search page in new tab [#32](https://github.com/iridium-browser/iridium-browser/issues/32)
+- Change setting for notifications about new network printers to be off by default [#31](https://github.com/iridium-browser/iridium-browser/issues/31)
+- Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
 
-
-## next release (43.6)
+## 43.6-rc
 
 - Based on Chromium 43.0.2357.130
 - Omnibar with Qwant backend will only search the "Web" space (rather than "Web, Images and News") [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
