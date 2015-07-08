@@ -10,15 +10,17 @@ The following changes are planned to land with next Iridium release.
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
-- Always show component extensions in `chrome://extensions` [#28](https://github.com/iridium-browser/iridium-browser/issues/28)
 
 ## next release (43.7)
 
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
+- Add trk:220 marker for translation service [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
+- Always show component extensions in `chrome://extensions` [#28](https://github.com/iridium-browser/iridium-browser/issues/28)
 - Autofill triggered trk:158 [#30](https://github.com/iridium-browser/iridium-browser/issues/30)
 - Change setting for notifications about new network printers to be off by default [#31](https://github.com/iridium-browser/iridium-browser/issues/31)
 - Show about:blank instead of search page in new tabs [#32](https://github.com/iridium-browser/iridium-browser/issues/32)
 - Avoid invoking Google promotion fetching [#33](https://github.com/iridium-browser/iridium-browser/issues/33) instead of search page
+- Disable reporting of safebrowsing incidents and safebrowsing override actions
 
 ## 43.6-rc
 
