@@ -11,9 +11,14 @@ The following changes are planned to land with next Iridium release.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## next release (43.7)
+## 43.8-rc
+
+- Based on Chromium 43.0.2357.132
+
+## 43.7-rc
 
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
+- Use cached safebrowsing lists [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
 - Add trk:220 marker for translation service [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Always show component extensions in `chrome://extensions` [#28](https://github.com/iridium-browser/iridium-browser/issues/28)
 - Autofill triggered trk:158 [#30](https://github.com/iridium-browser/iridium-browser/issues/30)
