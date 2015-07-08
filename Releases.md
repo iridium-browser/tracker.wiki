@@ -15,10 +15,10 @@ The following changes are planned to land with next Iridium release.
 ## next release (43.7)
 
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
-- Autofill triggers trk:158 [#30](https://github.com/iridium-browser/iridium-browser/issues/30)
-- Show truly blank pages when opening new tab [#33](https://github.com/iridium-browser/iridium-browser/issues/33) instead of search page
+- Autofill triggered trk:158 [#30](https://github.com/iridium-browser/iridium-browser/issues/30)
 - Change setting for notifications about new network printers to be off by default [#31](https://github.com/iridium-browser/iridium-browser/issues/31)
-- Do not load search page in new tab [#32](https://github.com/iridium-browser/iridium-browser/issues/32)
+- Show about:blank instead of search page in new tabs [#32](https://github.com/iridium-browser/iridium-browser/issues/32)
+- Avoid invoking Google promotion fetching [#33](https://github.com/iridium-browser/iridium-browser/issues/33) instead of search page
 
 ## 43.6-rc
 
