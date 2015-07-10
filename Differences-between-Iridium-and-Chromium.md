@@ -26,7 +26,7 @@ The [[Releases]] page contains information about changes between the different v
 * Input form autofill is disabled by default
 * For IPv6 probes, use a DNS root server instead of Google
 * The default search provider is [Qwant](https://www.qwant.com)
-* Load "about:blank" on new tabs instead of the currently set search engine.
+* Load "about:blank" on new tabs instead of the currently set search engine and/or promotions.
 * Don't report safebrowsing overrides.
 * Don't use autofill download service.
 
@@ -42,6 +42,7 @@ The [[Releases]] page contains information about changes between the different v
 * Disable Google Clould Messagin (GCM) status check
 * Disable Google Now
 * Disable automatic update check
+* Disable profile-import on first run
 
 ## Networking changes
 
