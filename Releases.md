@@ -11,7 +11,11 @@ The following changes are planned to land with next Iridium release.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## 43.8-rc
+## 43.8
+
+- remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
+
+## 43.8-rc1
 
 - Based on Chromium 43.0.2357.132
 
