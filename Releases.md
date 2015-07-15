@@ -14,11 +14,11 @@ The following changes are planned to land with next Iridium release.
 
 - remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
 
-## 43.8-rc1
+#### 43.8-rc1
 
 - Based on Chromium 43.0.2357.132
 
-## 43.7-rc
+#### 43.7-rc1
 
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
 - Use cached safebrowsing lists [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
@@ -30,7 +30,7 @@ The following changes are planned to land with next Iridium release.
 - Avoid invoking Google promotion fetching [#33](https://github.com/iridium-browser/iridium-browser/issues/33) instead of search page
 - Disable reporting of safebrowsing incidents and safebrowsing override actions
 
-## 43.6-rc
+#### 43.6-rc1
 
 - Based on Chromium 43.0.2357.130
 - Omnibar with Qwant backend will only search the "Web" space (rather than "Web, Images and News") [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
