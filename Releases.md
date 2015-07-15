@@ -18,7 +18,7 @@ The following changes are planned to land with next Iridium release.
 
 - Based on Chromium 43.0.2357.132
 
-#### 43.7-rc1
+#### 43.7-rc2
 
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
 - Use cached safebrowsing lists [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
