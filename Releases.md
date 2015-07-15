@@ -10,7 +10,7 @@ The following changes are planned to land with next Iridium release.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## 43.8
+## 43.8 (current release)
 
 - remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
 
@@ -38,7 +38,7 @@ The following changes are planned to land with next Iridium release.
 - Additional code paths of Hotword, New Tab Page Promo, and Network Prediction have been disabled
 - Flag more GCM addresses for now [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## 43.5 (current release)
+## 43.5
 
 - Avoid even building the HotWording C code and browser extension
 
