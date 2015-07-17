@@ -19,7 +19,6 @@ The [[Releases]] page contains information about changes between the different v
 * Network/DNS prediction is disabled by default
 * Block third-party cookies by default
 * Link auditing (`<a ping="...">`) is disabled by default
-* Fetch safebrowsing list from `iridiumbrowser.de` where it will be updated regularly
 * Fetch plugins list from `iridiumbrowser.de` where it will be updated regularly
 * Site data (cookies, local storage, etc.) is only kept until exit, by default
 * Passwords are not stored by default
