@@ -26,7 +26,7 @@ The [[Releases]] page contains information about changes between the different v
 * For IPv6 probes, use a DNS root server instead of Google
 * The default search provider is [Qwant](https://www.qwant.com)
 * Load "about:blank" on new tabs instead of the currently set search engine and/or promotions.
-* Don't report safebrowsing overrides.
+* Don't report Safe Browsing overrides.
 * Don't use autofill download service.
 
 ## Disabled features
@@ -60,3 +60,8 @@ The [[Releases]] page contains information about changes between the different v
 * Don't warn about missing API keys (services are not used anyway)
 * Iridium will show a warning bar when running possibly unwanted requests (trk prefix)
 * Show all extensions (including internals) in `chrome://extensions`.
+
+
+## Google Safe Browsing
+
+Iridium has [Google Safe Browsing](http://blog.chromium.org/2012/01/all-about-safe-browsing.html) enabled by default. This means within 5 minutes after start and then every 30 minutes a request to Google is made to update the local safe browsing data base. You can disable it at any time in the settings by unchecking Privacy -> Enable phising and malware protection (advanced settings) to avoid this request to Google.
