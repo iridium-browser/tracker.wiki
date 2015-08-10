@@ -4,11 +4,12 @@ This is a list of all our public releases. Newest release is found at the top.
 
 ## future release
 
-The following changes are planned to land with next Iridium release.
-
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
+
+## 44.0
+
 - Disable cookies for safebrowsing background requests [#37](https://github.com/iridium-browser/iridium-browser/issues/37)
 - Disable battery status API [#40](https://github.com/iridium-browser/iridium-browser/issues/40)
 
