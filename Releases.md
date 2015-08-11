@@ -13,7 +13,7 @@ This is a list of all our public releases. Newest release is found at the top.
 - Disable cookies for safebrowsing background requests [#37](https://github.com/iridium-browser/iridium-browser/issues/37)
 - Disable battery status API [#40](https://github.com/iridium-browser/iridium-browser/issues/40)
 
-## 44.0~rc1
+#### 44.0-rc1
 
 - based on Chromium 44.0.2403.125
 
