@@ -28,6 +28,8 @@ The [[Releases]] page contains information about changes between the different v
 * Load "about:blank" on new tabs instead of the currently set search engine and/or promotions.
 * Don't report Safe Browsing overrides.
 * Don't use autofill download service.
+* Disable cookies for safebrowsing background requests.
+* Disable the battery status API.
 
 ## Disabled features
 
