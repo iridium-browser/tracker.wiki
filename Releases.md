@@ -8,7 +8,7 @@ This is a list of all our public releases. Newest release is found at the top.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## 44.0
+## 44.0 (current release)
 
 - Disable cookies for safebrowsing background requests [#37](https://github.com/iridium-browser/iridium-browser/issues/37)
 - Disable battery status API [#40](https://github.com/iridium-browser/iridium-browser/issues/40)
@@ -17,7 +17,7 @@ This is a list of all our public releases. Newest release is found at the top.
 
 - based on Chromium 44.0.2403.125
 
-## 43.8 (current release)
+## 43.8
 
 - remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
 
