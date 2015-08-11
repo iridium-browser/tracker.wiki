@@ -15,11 +15,11 @@ This is a list of all our public releases. Newest release is found at the top.
 
 #### 44.0-rc1
 
-- based on Chromium 44.0.2403.125
+- Based on Chromium 44.0.2403.125
 
 ## 43.8
 
-- remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
+- Remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
 
 #### 43.8-rc1
 
