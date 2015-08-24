@@ -7,7 +7,12 @@ This is a list of all our public releases. Newest release is found at the top.
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
-- Disable new avatar menu [#41](https://github.com/iridium-browser/iridium-browser/issues/41)
+
+## 44.1
+
+- Chromium 44.0.2403.157
+- Disable avatar menu [#41](https://github.com/iridium-browser/iridium-browser/issues/41)
+- Re-enable the dropdown showing for form text fields when typing or Down key is pressed
 
 ## 44.0 (current release)
 
