@@ -8,6 +8,14 @@ This is a list of all our public releases. Newest release is found at the top.
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
+## 46.0~rc1
+
+- Chromium 46.0.2490.71
+
+## 45.0~rc1
+
+- Chromium 45.0.2454.93
+
 ## 44.1 (current release)
 
 - Chromium 44.0.2403.157
@@ -19,7 +27,7 @@ This is a list of all our public releases. Newest release is found at the top.
 - Disable cookies for safebrowsing background requests [#37](https://github.com/iridium-browser/iridium-browser/issues/37)
 - Disable battery status API [#40](https://github.com/iridium-browser/iridium-browser/issues/40)
 
-#### 44.0-rc1
+#### 44.0~rc1
 
 - Based on Chromium 44.0.2403.125
 
@@ -27,11 +35,11 @@ This is a list of all our public releases. Newest release is found at the top.
 
 - Remove non-working solution for [#10](https://github.com/iridium-browser/iridium-browser/issues/10), SB lists are now directly fetched from Google again
 
-#### 43.8-rc1
+#### 43.8~rc1
 
 - Based on Chromium 43.0.2357.132
 
-#### 43.7-rc2
+#### 43.7~rc2
 
 - Disable auto-import of settings from other browsers [#7](https://github.com/iridium-browser/iridium-browser-ubuntu/issues/7)
 - Use cached safebrowsing lists [#10](https://github.com/iridium-browser/iridium-browser/issues/10)
@@ -43,7 +51,7 @@ This is a list of all our public releases. Newest release is found at the top.
 - Avoid invoking Google promotion fetching [#33](https://github.com/iridium-browser/iridium-browser/issues/33) instead of search page
 - Disable reporting of safebrowsing incidents and safebrowsing override actions
 
-#### 43.6-rc1
+#### 43.6~rc1
 
 - Based on Chromium 43.0.2357.130
 - Omnibar with Qwant backend will only search the "Web" space (rather than "Web, Images and News") [#15](https://github.com/iridium-browser/iridium-browser/issues/15)
