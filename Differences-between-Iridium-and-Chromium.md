@@ -4,6 +4,8 @@ This page describes the changes we did in Iridium compared to the Chromium base 
 
 The [[Releases]] page contains information about changes between the different versions of Iridium.
 
+For the exact changes on code level see https://git.iridiumbrowser.de/cgit.cgi/iridium-browser/tree/?h=patchview 
+
 ## Security improvements
 
 * Increase RSA keysize to 2048 bits for self-signed certificates (used by WebRTC)
