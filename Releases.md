@@ -7,21 +7,21 @@ This is a list of all our public releases. Newest release is found at the top.
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## 46.0
+## 46.0 (current release)
 
 - Chromium 46.0.2490.80
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
 - Delete the "Sign in to Iridium..." menu entry [#23](https://github.com/iridium-browser/iridium-browser/issues/23)
 
-## 46.0~rc1
+### 46.0~rc1
 
 - Chromium 46.0.2490.71
 
-## 45.0~rc1
+### 45.0~rc1
 
 - Chromium 45.0.2454.93
 
-## 44.1 (current release)
+## 44.1
 
 - Chromium 44.0.2403.157
 - Disable avatar menu [#41](https://github.com/iridium-browser/iridium-browser/issues/41)
