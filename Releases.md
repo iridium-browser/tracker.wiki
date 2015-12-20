@@ -7,7 +7,11 @@ This is a list of all our public releases. Newest release is found at the top.
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
-## 46.0 (current release)
+## 47.0 (current release)
+
+- Chromium 47.0.2526.106
+
+## 46.0
 
 - Chromium 46.0.2490.80
 - Remove request to translate.googleapis.com when settings are opened [#18](https://github.com/iridium-browser/iridium-browser/issues/18)
