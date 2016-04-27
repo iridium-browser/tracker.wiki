@@ -7,6 +7,11 @@ This is a list of all our public releases. Newest release is found at the top.
 - Dictionary download from cache.iridiumbrowser.de host [#2](https://github.com/iridium-browser/iridium-browser/issues/2)
 - Remove request to android.clients.google.com and mtalk.google.com [#19](https://github.com/iridium-browser/iridium-browser/issues/19)
 
+## 51.0 (beta)
+
+- Chromium 51.0.2704.22
+- inherited: NPAPI support is removed
+
 ## 50.0
 
 - Chromium 50.0.2661.86
