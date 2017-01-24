@@ -68,6 +68,6 @@ For the exact changes on code level see https://git.iridiumbrowser.de/cgit.cgi/i
 
 ## Google Safe Browsing
 
-Iridium has [Google Safe Browsing](http://blog.chromium.org/2012/01/all-about-safe-browsing.html) enabled by default. This means within 5 minutes after start and then every 30 minutes a request to Google and/or iridiumbrowser.de (keeps a cache) is made to update the local safe browsing data base. You can disable it at any time in the settings by unchecking Privacy -> Protect you and your device from dangerous sites (advanced settings) to avoid this request to Google.
+Iridium has [Google Safe Browsing](http://blog.chromium.org/2012/01/all-about-safe-browsing.html) enabled by default. This means within 5 minutes after start and then periodically every 30(?) minutes, a request to iridiumbrowser.de (keeps a cache of the GSB data) is made to update the safe browsing database. You can disable it at any time in the settings by unchecking “Privacy -> Protect you and your device from dangerous sites” (advanced settings) to avoid this request.
 
 ![](http://i.imgur.com/3ocZBFq.png)
