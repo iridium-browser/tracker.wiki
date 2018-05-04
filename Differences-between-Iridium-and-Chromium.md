@@ -42,7 +42,7 @@ For the exact changes on code level see https://git.iridiumbrowser.de/cgit.cgi/i
 * Disable Google experiments status check
 * Disable Google translation service
 * Disable Google promotion fetching
-* Disable Google Clould Messagin (GCM) status check
+* Disable Google Cloud Messaging (GCM) status check
 * Disable Google Now
 * Disable automatic update check
 * Disable profile-import on first run
