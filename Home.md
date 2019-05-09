@@ -1,4 +1,5 @@
-Table of Contents
+## Iridium Browser - wiki ##
+**Table of Contents**
 - [Differences between Iridium and Chromium](https://github.com/iridium-browser/tracker/wiki/Differences-between-Iridium-and-Chromium "view Differences between Iridium and Chromium")
   - [Security improvements](https://github.com/iridium-browser/tracker/wiki/Differences-between-Iridium-and-Chromium#security-improvements "security improvements")
   - [Privacy enhancements](https://github.com/iridium-browser/tracker/wiki/Differences-between-Iridium-and-Chromium#privacy-enhancements "privacy enhancements")
