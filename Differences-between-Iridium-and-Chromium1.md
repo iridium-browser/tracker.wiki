@@ -1,5 +1,3 @@
-# Differences between Iridium and Chromium
-
 This page describes the changes we did in Iridium compared to the Chromium base version. Please note that this list might not be exhaustive, so always check the Git repository at https://git.iridiumbrowser.de/cgit.cgi/iridium-browser/ for the latest changes.
 
 The [[Releases]] page contains information about changes between the different versions of Iridium.
